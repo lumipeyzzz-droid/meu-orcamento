@@ -1,0 +1,5 @@
+# gerado pelo build (o site fica em docs/, que vai para o repositório)
+Meu-orcamento.html
+# capturas de tela dos testes
+testes/saida/
+node_modules/
