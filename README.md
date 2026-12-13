@@ -4,7 +4,7 @@ App de orçamento pessoal para celular: lançamentos de entradas e gastos, categ
 
 Funciona sem internet. Os dados ficam só no aparelho de quem usa: nada vai para o GitHub nem para outro lugar.
 
-**Abrir e instalar:** https://SEU-USUARIO.github.io/meu-orcamento/
+**Abrir e instalar:** https://lumipeyzzz-droid.github.io/meu-orcamento/
 
 No Android, toque em "Instalar o app" no Início (ou no menu ⋮ do Chrome, "Instalar app"). No iPhone, abra no Safari, toque em Compartilhar e em "Adicionar à Tela de Início".
 
